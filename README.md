@@ -29,7 +29,7 @@ A rally game that runs in the browser. The cars look low-poly, but the handling 
 
 - **Featured Stages:**
   - Nine fixed stages. Each has bronze, silver and gold times.
-  - Medals give stars, and stars unlock the Mistral 77 (4 ★), the Atlas Raid (8 ★) and the Havoc B (14 ★).
+  - Medals give stars, and stars unlock the Mistral 77 (4 ★), the Atlas Raid (8 ★), the Tempest Evo (11 ★), the Havoc B (14 ★) and the Scorpion 037 (18 ★).
 - **Quick Stage:**
   - Pick the landscape, length (2–10 km), turn difficulty, time of day, weather and seed.
   - Each stage has a code, for example `F1201-2FMC`. A friend can type it in to drive the same stage.
@@ -40,6 +40,22 @@ A rally game that runs in the browser. The cars look low-poly, but the handling 
 - **Endless Run:** a road that never ends. You start with 75 s, and each kilometre checkpoint adds time.
 
 Every stage keeps a **ghost** of your best run. After the finish you can **watch a replay** with TV-style cameras.
+
+Each stage opens with a short **TV intro**: a drone shot down the road, a trackside shot of your car, then the camera swings in behind you. Press any key or tap to skip it. Retrying a stage goes straight to the countdown. A **TV helicopter** follows you down the stage (with a searchlight at night), and the crowd cheers louder as you pass. Both can be turned off in Settings.
+
+## Style, levels and daily challenges
+
+- **Style points:** drifts, jumps and perfect launches build a combo shown at the top right.
+  - Each new move in the same combo raises the multiplier, up to ×5.
+  - The combo banks after a couple of seconds without a new move. A big crash or a reset loses it.
+- **Perfect launch:** hit the gas just before GO, so the revs are in the sweet spot (not bouncing off the limiter) as the lights go out.
+- **XP and levels:** every finished stage gives XP for distance, medals and style. Each level-up pays a credit bonus.
+- **Daily challenges:** three new challenges every day (easy, medium and hard), shown on the main menu. They pay credits and XP.
+- Style points also pay credits at the end of a stage, up to 500 CR.
+
+## Photo mode
+
+Pause and pick **Photo**. Drag to orbit the car, pinch or scroll to zoom, and change the field of view and filter (Natural, Vivid, Mono, Retro, Cold). **Save photo** downloads a PNG.
 
 ## Credits, upgrades and cars
 
@@ -101,7 +117,10 @@ js/camera.js      chase/bonnet/bumper/helicopter, replay TV cams, garage orbit
 js/ai.js          autopilot (menu demo, cool-down lap, testing)
 js/hud.js         timer, pace-note cards, speedo, minimap
 js/net.js         accounts (name + PIN), cloud save, world leaderboards, ghosts
-js/session.js     one stage: countdown, timing, splits, ghost, replay, resets
+js/style.js       style points: drift / jump / launch combos
+js/progress.js    XP, levels and daily challenges
+js/heli.js        the TV helicopter
+js/session.js     one stage: intro, countdown, timing, splits, ghost, replay, resets
 js/ui.js          menus, garage, settings, results, rally event
 js/main.js        renderer, quality presets, dynamic resolution, main loop
 ```
