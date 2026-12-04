@@ -43,6 +43,17 @@ Every stage keeps a **ghost** of your best run. After the finish you can **watch
 
 Each stage opens with a short **TV intro**: a drone shot down the road, a trackside shot of your car, then the camera swings in behind you. Press any key or tap to skip it. Retrying a stage goes straight to the countdown. A **TV helicopter** follows you down the stage (with a searchlight at night), and the crowd cheers louder as you pass. Both can be turned off in Settings.
 
+## Play with friends
+
+- **Lobbies:** sign in, pick **Play with Friends** and create a lobby. Send your friends the 4-letter code. Up to 8 racers.
+- **Host settings:** the host picks the stage and turns collisions on or off. Racers can change car (in the garage) and press **Ready**.
+- **Collisions on:** everyone starts on a two-wide grid and the cars bump into each other for real. This needs a **wide stage**: eight stages with a road about twice as wide and no hairpins (Timber Boulevard, Mesa Motorway, Glacier Highway, Harbour Dash, Thunder Valley, Dust Devil Dash, Moonlight Mile, Storm Coast).
+- **Collisions off:** the cars are see-through and everyone shares the start. Any stage works: wide stages, featured stages, the Daily Stage or any quick-stage code.
+- **The race:** the start lights are synced so everyone gets GO together. A live standings box shows your position and the gap to each racer, and their cars show on the minimap with name tags above them. Esc opens a menu, but the race keeps going.
+- **Rewards:** credits for your place, style points, XP and daily challenge progress. Lobby races don't post leaderboard times.
+
+Lobbies use the same database and racer accounts as Riptide Run. They're stored under `lobbies/R-XXXX`, so they never mix with Riptide Run's lobbies and the existing database rules already allow them.
+
 ## Style, levels and daily challenges
 
 - **Style points:** drifts, jumps and perfect launches build a combo shown at the top right.
@@ -120,6 +131,7 @@ js/net.js         accounts (name + PIN), cloud save, world leaderboards, ghosts
 js/style.js       style points: drift / jump / launch combos
 js/progress.js    XP, levels and daily challenges
 js/heli.js        the TV helicopter
+js/mp.js          play with friends: lobbies, live car sync, standings, race results
 js/session.js     one stage: intro, countdown, timing, splits, ghost, replay, resets
 js/ui.js          menus, garage, settings, results, rally event
 js/main.js        renderer, quality presets, dynamic resolution, main loop
