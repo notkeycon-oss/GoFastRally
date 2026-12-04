@@ -93,6 +93,12 @@ Go Fast Rally is also hosted inside the Riptide Run site at `https://notkeycon-o
 - **Sign-in:** if you're signed in to Riptide Run there, Go Fast Rally signs you in with the same racer.
 - **Online list:** you show up in Riptide Run's **Online now** list.
 - **Admin:** the Riptide Run admin panel's **🏁 GO FAST RALLY** tab manages rally racers and rally leaderboards.
+- **Events and announcements:** the admin panel's **Events** tab works for both games. Each setting can target both games, Riptide Run only or Go Fast Rally only:
+  - **Pop-up announcement:** shows once for every racer who opens the game in the next 24 hours (never mid-stage).
+  - **Main-menu message** and **multiplier:** in Go Fast Rally the multiplier (×2, ×3, ×5) applies to the credits and XP from every stage.
+  - **Rally featured stage:** the chosen featured stage pays ×1.5 credits and gets a ⭐ tag in the stage list.
+  - **Maintenance mode:** turns off leaderboards and lobbies in both games.
+  - The game checks for changes every 10 seconds.
 - **Updating the hosted copy:** run `tools/deploy-to-riptide.sh /path/to/riptide-run`, then commit in that repo.
 
 ### One-time database setup
