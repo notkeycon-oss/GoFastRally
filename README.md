@@ -28,8 +28,9 @@ A rally game that runs in the browser. The cars look low-poly, but the handling 
 ## Modes
 
 - **Featured Stages:**
-  - Nine fixed stages. Each has bronze, silver and gold times.
+  - Fifteen fixed stages. Each has bronze, silver and gold times.
   - Medals give stars, and stars unlock the Mistral 77 (4 ★), the Atlas Raid (8 ★), the Tempest Evo (11 ★), the Havoc B (14 ★) and the Scorpion 037 (18 ★).
+- **Landscapes:** Pine Forest, Red Canyon, Alpine Snow, Coastal Tarmac, **Autumn Valley** (fast gravel through red maples and golden aspens) and **Highland Moor** (open heather hills, huge blind crests and dry-stone walls along the road). Clear nights on snow and moor stages bring the northern lights.
 - **Quick Stage:**
   - Pick the landscape, length (2–10 km), turn difficulty, time of day, weather and seed.
   - Each stage has a code, for example `F1201-2FMC`. A friend can type it in to drive the same stage.
@@ -47,9 +48,10 @@ Each stage opens with a short **TV intro**: a drone shot down the road, a tracks
 
 - **Lobbies:** sign in, pick **Play with Friends** and create a lobby. Send your friends the 4-letter code. Up to 8 racers.
 - **Host settings:** the host picks the stage and turns collisions on or off. Racers can change car (in the garage) and press **Ready**.
-- **Collisions on:** everyone starts on a two-wide grid and the cars bump into each other for real. This needs a **wide stage**: eight stages with a road about twice as wide and no hairpins (Timber Boulevard, Mesa Motorway, Glacier Highway, Harbour Dash, Thunder Valley, Dust Devil Dash, Moonlight Mile, Storm Coast).
+- **Collisions on:** everyone starts on a two-wide grid and the cars bump into each other for real. This needs a **wide stage**: twelve stages with a road about twice as wide and no hairpins (Timber Boulevard, Mesa Motorway, Glacier Highway, Harbour Dash, Thunder Valley, Dust Devil Dash, Moonlight Mile, Storm Coast, Golden Mile, Moorland Motorway, Red Leaf Rush, Highland Fling).
 - **Collisions off:** the cars are see-through and everyone shares the start. Any stage works: wide stages, featured stages, the Daily Stage or any quick-stage code.
 - **The race:** the start lights are synced so everyone gets GO together. A live standings box shows your position and the gap to each racer, and their cars show on the minimap with name tags above them. Esc opens a menu, but the race keeps going.
+- **Smooth cars:** each racer sends about 10 updates a second. The other cars are drawn from a short buffer along a smooth curve through those updates, then carried forward by the measured network delay so they show where they really are. A late or bunched-up update never makes a car jump.
 - **Rewards:** credits for your place, style points, XP and daily challenge progress. Lobby races don't post leaderboard times.
 
 Lobbies use the same database and racer accounts as Riptide Run. They're stored under `lobbies/R-XXXX`, so they never mix with Riptide Run's lobbies and the existing database rules already allow them.
