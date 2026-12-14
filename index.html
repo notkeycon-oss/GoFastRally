@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<style>.mb.arcade{width:100%;margin:10px 0 2px;background:linear-gradient(90deg,rgba(255,210,63,.32),rgba(28,58,212,.3));border:2px solid #ffd23f;box-shadow:0 6px 22px rgba(255,210,63,.2)}.mb.arcade b{color:#ffd23f}.mb.arcade:hover{transform:translateY(-2px)}.sec.arcadeSec{border-color:#ffd23f!important;color:#ffd23f!important}</style>
 </head>
 <body>
 <canvas id="gl"></canvas>
@@ -96,6 +97,7 @@
     <div class="profile" id="profile"></div>
     <div class="lvl" id="lvl"></div>
     <div class="acct" id="acct"></div>
+    <button class="mb arcade" id="toArcade" onclick="location.href='https://notkeycon-oss.github.io/'"><b>🎮 ALL GAMES</b><small>Riptide Run, Tracer Golf and more · chat and share game ideas</small></button>
     <div class="mbtns">
       <button class="mb main" data-go="stages"><b>FEATURED STAGES</b><small>Nine hand-picked stages · earn stars</small></button>
       <button class="mb friends" data-go="friends"><b>🏁 PLAY WITH FRIENDS</b><small id="friendsSub">Race up to 8 friends live</small></button>
@@ -317,6 +319,7 @@
       <button class="sec" id="pSettings">SETTINGS</button>
       <button class="sec" id="pHelp">HOW TO PLAY</button>
       <button class="sec" id="pQuit">QUIT TO MENU</button>
+      <button class="sec arcadeSec" onclick="location.href='https://notkeycon-oss.github.io/'">🎮 ALL GAMES</button>
     </div>
   </div>
 </div>
